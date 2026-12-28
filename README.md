@@ -7,7 +7,7 @@
 
 A small path tracer and a whole procedural world in readable C++20. No game engine, no libraries, no graphics card. About 1,000 lines, made for learning.
 
-**[Part 1: the film](https://www.youtube.com/watch?v=JIq65SNHIYg)** · Part 2: how it was made (link follows) · Interactive guide (link follows)
+**[Part 1: the film](https://www.youtube.com/watch?v=JIq65SNHIYg)** · Part 2: how it was made (link follows) · [Interactive guide](https://www.webxexpert.com/labs/procedural-3d-raytracing)
 
 ## The film behind it
 
