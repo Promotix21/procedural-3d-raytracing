@@ -1,0 +1,8 @@
+build/
+out*/
+frames/
+*.part
+*.ppm
+*.mp4
+!assets/*.mp4
+.DS_Store
